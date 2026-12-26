@@ -1,0 +1,10 @@
+h1	Project notes
+p	Wall Go II • Portfolio edition
+h2	One board, two controls
+p	The phone and TV layouts share the same game engine. Tap a destination on the phone or use the remote to move one step at a time.
+h2	Choosing a path
+p	When both routes around a corner are clear, tap the intermediate square first to choose the bend. The yellow path records the route you kept after any undo.
+h2	The computer opponent
+p	The AI compares complete turns, including the wall. It searches a copy of the board so it can consider alternatives without changing the game you see.
+h2	Rule variations
+p	The four-player setup and the option to stop a round piece after one step are choices made for this implementation.
